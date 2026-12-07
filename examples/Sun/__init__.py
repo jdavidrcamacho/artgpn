@@ -1,0 +1,1 @@
+"""Solar activity example package."""
