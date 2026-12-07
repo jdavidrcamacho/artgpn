@@ -102,3 +102,6 @@ venv.bak/
 
 # mypy
 .mypy_cache/
+
+# Generated example chains, reports, and figures
+examples/*/output/
