@@ -31,7 +31,18 @@ output to directly predict another.
 ---
 ## Installation
 
-artgpn requires Python 3.11 or newer. Install the core library from a checkout:
+artgpn supports Python 3.11–3.14. Once the release is available on PyPI,
+install it with:
+
+```bash
+python -m pip install artgpn
+```
+
+For the optional sampling or example dependencies, use
+`python -m pip install "artgpn[sampling]"` or
+`python -m pip install "artgpn[examples]"`.
+
+To install from a checkout:
 
 ```bash
 python -m pip install .
